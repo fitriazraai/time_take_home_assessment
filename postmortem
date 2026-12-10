@@ -1,0 +1,5 @@
+1. Question on impact of holidays on Taxi Demand
+Fix --> To explain how I would join a table with the dates of public holidays in the Intermediate Layer to be able to see impact of holidays on daily taxi demand
+
+2. How to address any eventual changes in Subcription names (i.e 100MBPS TO 200 MPBS)
+Fix --> create a new staging view that has the historical data of product/subcription names and their creation/update dates. Use this table and join in intermediate layer to apply most updated product name based on date
